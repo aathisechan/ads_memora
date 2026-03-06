@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Welcome | Choose Your Destination</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='homepage/css/home.css') }}" />
+</head>
+
+<body>
+  <!-- TOP HEADER WITH LOGO, SOCIAL, CONTACT -->
+  <header class="main-header">
+    <div class="header-container">
+      <div class="logo-about-wrapper">
+        <div class="logo-section">
+          <img src="{{ url_for('static', filename='homepage/images/logo.jpg') }}" alt="Memora Enterprises Logo" class="logo-img" id="logo-img" />
+        </div>
+        <div class="about-button-section">
+          <button class="about-btn" id="about-btn">About Us</button>
+        </div>
+      </div>
+
+      <div class="social-section">
+        <a href="https://www.facebook.com/share/1BJNqEdgzz/" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/memora_enterprises?igsh=MXAxc2FibHVoNTlr&utm_source=qr" class="social-icon"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.linkedin.com/in/memora-stones-and-carvings-43a13a389?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" class="social-icon"><i class="fab fa-linkedin"></i></a>
+      </div>
+
+      <div class="contact-info-section">
+        <div class="contact-item">
+          <i class="fas fa-phone"></i>
+          <div class="contact-text">
+            <span class="contact-label">Call anytime</span>
+            <span class="contact-value">+91 87546 62400</span>
+          </div>
+        </div>
+        <div class="contact-item">
+          <i class="fas fa-envelope"></i>
+          <div class="contact-text">
+            <span class="contact-label">Send email</span>
+            <span class="contact-value">memoraenterprises@gmail.com</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="container">
+    <!-- Left Side: Memora Enterprises -->
+    <div class="split split-left">
+      <div class="content">
+        <h1>STONES AND CARVINGS</h1>
+        <p>Discover the timeless beauty of premium granite exports and handcrafted stone artistry.</p>
+        <a href="{{ url_for('index') }}" class="btn">Enter World of Stone</a>
+      </div>
+    </div>
+
+    <!-- Right Side: Premium African Cashews -->
+    <div class="split split-right">
+      <div class="content">
+        <h1>ORGANICS</h1>
+        <p>Experience the finest export-quality African cashew kernels, sourced with integrity.</p>
+        <a href="{{ url_for('biz_index') }}" class="btn">Taste the Excellence</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Core Values Section -->
+  <section class="vision-mission-section">
+    <div class="vision-mission-container">
+      <div class="vision-mission" style="grid-template-columns: repeat(2, 1fr); gap: 30px;">
+        <!-- Value 1 -->
+        <div class="vm-item">
+          <div class="vm-icon">
+            <i class="fas fa-check-circle"></i>
+          </div>
+          <div class="vm-content">
+            <h4>Quality</h4>
+            <p>Every kernel undergoes rigorous inspection and grading.</p>
+          </div>
+        </div>
+
+        <!-- Value 2 -->
+        <div class="vm-item">
+          <div class="vm-icon">
+            <i class="fas fa-handshake"></i>
+          </div>
+          <div class="vm-content">
+            <h4>Trust</h4>
+            <p>Transparent, reliable communication with clients.</p>
+          </div>
+        </div>
+
+        <!-- Value 3 -->
+        <div class="vm-item">
+          <div class="vm-icon">
+            <i class="fas fa-sync-alt"></i>
+          </div>
+          <div class="vm-content">
+            <h4>Consistency</h4>
+            <p>Supply available year-round.</p>
+          </div>
+        </div>
+
+        <!-- Value 4 -->
+        <div class="vm-item">
+          <div class="vm-icon">
+            <i class="fas fa-globe"></i>
+          </div>
+          <div class="vm-content">
+            <h4>Compliance</h4>
+            <p>Aligned with global phytosanitary & food safety regulations.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATISTICS SECTION -->
+  <section class="stats-section">
+    <div class="stats-container">
+      <div class="stat-item">
+        <div class="stat-number" data-target="15" data-suffix="+">0+</div>
+        <div class="stat-label">Years of Excellence</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number" data-target="100" data-suffix="%">0%</div>
+        <div class="stat-label">Eco-Friendly</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number" data-target="490" data-suffix="+">0+</div>
+        <div class="stat-label">Global Clients Served</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number" data-target="1000" data-suffix="T" data-format="comma">0T</div>
+        <div class="stat-label">Capacity</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Us Slider -->
+  <div class="about-slider-panel" id="about-slider">
+    <button class="slider-close" id="slider-close">&times;</button>
+    <div class="home-about-text">
+      <h5>About Us</h5>
+      <p>We are an <span class="highlight">international export company</span> committed to delivering <span class="highlight">quality products</span> to global markets through <span class="highlight">direct partnerships</span> with manufacturers. By working closely with <span class="highlight">trusted producers</span>, we ensure <span class="highlight">consistent quality</span>, <span class="highlight">competitive pricing</span>, and <span class="highlight">reliable supply</span> for our overseas clients.</p>
+      <p>Our business model eliminates unnecessary intermediaries, allowing us to maintain <span class="highlight">transparency</span> across sourcing, production, and logistics. This <span class="highlight">direct collaboration</span> enables us to meet <span class="highlight">international standards</span>, customize products as per buyer requirements, and ensure <span class="highlight">timely deliveries</span>.</p>
+      <p>With a strong focus on <span class="highlight">compliance</span>, documentation, and export regulations, we serve clients across <span class="highlight">multiple countries</span> with <span class="highlight">professionalism and integrity</span>. Our goal is to build <span class="highlight">long-term partnerships</span> by offering <span class="highlight">dependable service</span>, <span class="highlight">ethical sourcing</span>, and products that meet <span class="highlight">global expectations</span>.</p>
+      <p>Driven by <span class="highlight">market knowledge</span> and a <span class="highlight">customer-first approach</span>, we continue to expand our <span class="highlight">global footprint</span> while supporting manufacturers in reaching <span class="highlight">international buyers</span> efficiently.</p>
+    </div>
+  </div>
+
+  <script>
+    // Optional: Add simple JS to handle touch events better on mobile if needed
+    const splits = document.querySelectorAll('.split');
+
+    splits.forEach(split => {
+      split.addEventListener('mouseenter', () => {
+        // Add active class if needed for more complex JS animations
+      });
+    });
+
+    // Counter animation function
+    function animateCounter(element) {
+      const target = parseInt(element.getAttribute('data-target'));
+      const suffix = element.getAttribute('data-suffix') || '';
+      const duration = 2500; // 2.5 seconds
+      const increment = target / (duration / 16); // 60fps
+      let current = 0;
+
+      const updateCounter = () => {
+        current += increment;
+        if (current < target) {
+          // Format number with comma if needed
+          let displayValue = Math.floor(current);
+          if (element.hasAttribute('data-format') && element.getAttribute('data-format') === 'comma') {
+            displayValue = displayValue.toLocaleString();
+          }
+          element.textContent = displayValue + suffix;
+          requestAnimationFrame(updateCounter);
+        } else {
+          // Ensure final value is exact
+          let finalValue = target;
+          if (element.hasAttribute('data-format') && element.getAttribute('data-format') === 'comma') {
+            finalValue = target.toLocaleString();
+          } else {
+            finalValue = target.toString();
+          }
+          element.textContent = finalValue + suffix;
+        }
+      };
+
+      updateCounter();
+    }
+
+    // Intersection Observer to trigger animation when section is visible
+    const statsSection = document.querySelector('.stats-section');
+    const statNumbers = document.querySelectorAll('.stat-number');
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          statNumbers.forEach(stat => {
+            if (!stat.classList.contains('animated')) {
+              stat.classList.add('animated');
+              animateCounter(stat);
+            }
+          });
+          observer.unobserve(entry.target);
+        }
+      });
+    }, {
+      threshold: 0.5
+    });
+
+    if (statsSection) {
+      observer.observe(statsSection);
+    }
+
+    // About Slider functionality
+    const aboutBtn = document.getElementById('about-btn');
+    const aboutSlider = document.getElementById('about-slider');
+    const sliderClose = document.getElementById('slider-close');
+
+    aboutBtn.addEventListener('click', () => {
+      aboutSlider.classList.add('active');
+      document.body.style.overflow = 'hidden';
+    });
+
+    sliderClose.addEventListener('click', () => {
+      aboutSlider.classList.remove('active');
+      document.body.style.overflow = '';
+    });
+
+    // Close slider when clicking outside
+    aboutSlider.addEventListener('click', (e) => {
+      if (e.target === aboutSlider) {
+        aboutSlider.classList.remove('active');
+        document.body.style.overflow = '';
+      }
+    });
+
+    // Close slider on Escape key
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && aboutSlider.classList.contains('active')) {
+        aboutSlider.classList.remove('active');
+        document.body.style.overflow = '';
+      }
+    });
+  </script>
+</body>
+
+</html>

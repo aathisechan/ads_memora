@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='business1/css/home.css') }}" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <script src="{{ url_for('static', filename='business1/js/animations.js') }}" defer></script>
+</head>
+<body>
+
+  <!-- TOP HEADER WITH LOGO, SOCIAL, CONTACT -->
+  <header class="main-header">
+    <div class="header-container">
+      <div class="logo-section">
+        <img src="{{ url_for('static', filename='business1/images/logo.jpg') }}" alt="St'michael coirs Logo" class="logo-img" />
+      </div>
+
+      <div class="social-section">
+        <a href="https://www.facebook.com/share/1BJNqEdgzz/" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/memora_enterprises?igsh=MXAxc2FibHVoNTlr&utm_source=qr" class="social-icon"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.linkedin.com/in/memora-stones-and-carvings-43a13a389?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" class="social-icon"><i class="fab fa-linkedin"></i></a>
+      </div>
+
+      <div class="contact-info-section">
+        <div class="contact-item">
+          <i class="fas fa-phone"></i>
+          <div class="contact-text">
+            <span class="contact-label">Call anytime</span>
+            <span class="contact-value">+91 87546 62400</span>
+          </div>
+        </div>
+        <div class="contact-item">
+          <i class="fas fa-envelope"></i>
+          <div class="contact-text">
+            <span class="contact-label">Send email</span>
+            <span class="contact-value">memoraenterprises@gmail.com</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- NAVIGATION BAR -->
+  <nav class="main-nav">
+    <div class="nav-container">
+      <ul class="nav-menu">
+        <li><a href="{{ url_for('index') }}" class="active">Home</a></li>
+        <li><a href="{{ url_for('about') }}">About</a></li>
+        <li><a href="{{ url_for('services') }}">Services</a></li>
+        <li><a href="{{ url_for('gallery') }}">Gallery</a></li>
+        <li><a href="{{ url_for('contact') }}">Contact</a></li>
+      </ul>
+      <a href="{{ url_for('contact') }}" class="enquire-btn">Enquire Now</a>
+    </div>
+  </nav>
+
+  <!-- IMAGE SLIDER -->
+  <section class="home-slider">
+    <div class="slider-container">
+      <div class="slider-wrapper">
+        <div class="slide active">
+          <img src="{{ url_for('static', filename='business1/images/s1.JPG') }}" alt="Slide 1" />
+        </div>
+        <div class="slide">
+          <img src="{{ url_for('static', filename='business1/images/slide_2.png') }}" alt="Slide 2" />
+        </div>
+        <div class="slide">
+          <img src="{{ url_for('static', filename='business1/images/slider3.png') }}" alt="Slide 3" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section class="home-about-section">
+    <div class="home-about-container">
+      <div class="home-about-wrapper">
+        <!-- Left: Image -->
+        <div class="home-about-image">
+          <img src="{{ url_for('static', filename='business1/images/IMG_8393.jpg') }}" alt="About Us" />
+        </div>
+
+        <!-- Right: Content -->
+        <div class="home-about-text">
+          <h5>About Memora Enterprises</h5>
+          <h2>Crafting timeless elegance from nature's finest stones</h2>
+          <h3>Eco-friendly coir solutions for a sustainable future.</h3>
+          <p>With over <strong>15 years of expertise</strong>, <strong>Memora Enterprises</strong> is a leading supplier of <strong>100% natural coir products</strong>. We are committed to <strong>quality, sustainability, and innovation</strong>, delivering superior solutions for <strong>horticulture, floriculture, and industrial applications</strong> worldwide. Our focus on <strong>transparency and reliability</strong> makes us the preferred choice for coir-based products.</p>
+          <a href="{{ url_for('about') }}" class="home-about-btn">About Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <!-- SERVICES SECTION -->
+  <main class="services-main">
+    <section class="services-section">
+      <div class="services-container">
+        <div class="services-header">
+          <h5>Our Services</h5>
+          <h2>What We Offer</h2>
+        </div>
+
+        <div class="services-grid">
+          <!-- Service Card 1: Coconut Fibre -->
+          <div class="service-card">
+            <div class="service-image">
+              <img src="{{ url_for('static', filename='business1/images/IMG_6891.jpg') }}" alt="STONE" />
+              <div class="service-overlay">
+                <p>We export premium-quality black, grey, and multi-color granite blocks processed to international standards.</p>
+              </div>
+            </div>
+            <div class="service-content">
+              <h3>Granite Rough Block Exports</h3>
+              <div class="service-buttons">
+                <a href="{{ url_for('contact') }}" class="service-btn">Enquire Now</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Service Card 2: Cocopeat Blocks (5kg) -->
+          <div class="service-card">
+            <div class="service-image">
+              <img src="{{ url_for('static', filename='business1/images/IMG-20251114-WA0016.jpg') }}" alt="Cocopeat Blocks" />
+              <div class="service-overlay">
+                <p>We craft intricate Buddhist sculptures including Senju Kannon, black-granite Buddhas, marble figures, and meditation statues.</p>
+              </div>
+            </div>
+            <div class="service-content">
+              <h3>Handcrafted Buddhist Sculptures</h3>
+              <div class="service-buttons">
+                <a href="{{ url_for('contact') }}" class="service-btn">Enquire Now</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Service Card 3: Low EC Cocopeat Blocks -->
+          <div class="service-card">
+            <div class="service-image">
+              <img src="{{ url_for('static', filename='business1/images/IMG_6879.jpg') }}" alt="Low EC Cocopeat Blocks" />
+              <div class="service-overlay">
+                <p>We create traditional and modern Japanese tombstones with polished finishes, layered designs, and custom engravings.</p>
+              </div>
+            </div>
+            <div class="service-content">
+              <h3>Customized Japanese-Style Tombstones</h3>
+              <div class="service-buttons">
+                <a href="{{ url_for('contact') }}" class="service-btn">Enquire Now</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Service Card 4: High EC Cocopeat Blocks -->
+          <div class="service-card">
+            <div class="service-image">
+              <img src="{{ url_for('static', filename='business1/images/IMG_8398.jpg') }}" alt="High EC Cocopeat Blocks" />
+              <div class="service-overlay">
+                <p>We produce finely crafted Christian statues including Jesus, Pietà, angels, and devotional marble figures.</p>
+              </div>
+            </div>
+            <div class="service-content">
+              <h3>Christian Marble &amp; Stone Statues</h3>
+              <div class="service-buttons">
+                <a href="{{ url_for('contact') }}" class="service-btn">Enquire Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- STATISTICS SECTION -->
+    <section class="stats-section">
+      <div class="stats-container">
+        <div class="stat-item">
+          <div class="stat-number" data-target="15" data-suffix="+">0+</div>
+          <div class="stat-label">Years of Excellence</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" data-target="100" data-suffix="%">0%</div>
+          <div class="stat-label">Eco-Friendly</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" data-target="490" data-suffix="+">0+</div>
+          <div class="stat-label">Global Clients Served</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" data-target="1000" data-suffix="T" data-format="comma">0T</div>
+          <div class="stat-label">Capacity</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA SECTION -->
+    <section class="about-cta-section">
+      <div class="about-cta-container">
+        <h2>Get in touch today for premium products !</h2>
+      </div>
+    </section>
+
+    <!-- INDUSTRIES SECTION -->
+    <section class="industries-section">
+      <div class="industries-container">
+        <div class="industries-header">
+          <h2>Industries We Serve</h2>
+        </div>
+
+        <div class="industries-grid">
+          <!-- Industry 1: Temples & Religious Institutions -->
+          <div class="industry-card">
+            <div class="industry-icon">
+              <i class="fas fa-place-of-worship"></i>
+            </div>
+            <h3>Temples & Religious Institutions</h3>
+            <p>Providing sacred stone sculptures, deity statues, and architectural elements for temples and religious spaces worldwide.</p>
+          </div>
+
+          <!-- Industry 2: Memorial & Tombstone Companies -->
+          <div class="industry-card">
+            <div class="industry-icon">
+              <i class="fas fa-landmark"></i>
+            </div>
+            <h3>Memorial & Tombstone Companies</h3>
+            <p>Delivering custom-designed tombstones, memorial stones, and commemorative monuments with precision craftsmanship.</p>
+          </div>
+
+          <!-- Industry 3: Garden Designers & Landscaping Firms -->
+          <div class="industry-card">
+            <div class="industry-icon">
+              <i class="fas fa-tree"></i>
+            </div>
+            <h3>Garden Designers & Landscaping Firms</h3>
+            <p>Creating elegant stone lanterns, garden sculptures, and decorative elements that enhance outdoor spaces beautifully.</p>
+          </div>
+
+          <!-- Industry 4: Art Collectors & Cultural Centers -->
+          <div class="industry-card">
+            <div class="industry-icon">
+              <i class="fas fa-palette"></i>
+            </div>
+            <h3>Art Collectors & Cultural Centers</h3>
+            <p>Supplying museum-quality stone artworks, cultural artifacts, and heritage pieces for collectors and institutions.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PARTNER SECTION -->
+    <section class="partner-section">
+      <div class="partner-container">
+        <div class="partner-wrapper">
+          <!-- Left: Image -->
+          <div class="partner-image">
+            <img src="{{ url_for('static', filename='business1/images/IMG_8704.jpg') }}" alt="Partner with Us" />
+            <div class="partner-badge">
+              <i class="fas fa-user-tie"></i>
+              <span>Trusted by Industry Experts</span>
+            </div>
+          </div>
+
+          <!-- Right: Content -->
+          <div class="partner-content">
+            <h4 class="partner-subtitle">Quality, Reliability & Eco-Friendly Excellence</h4>
+            <h2>Partner with Us for Sustainable Stone Solutions</h2>
+            <p>At Memora Enterprises, we are committed to delivering high-quality, 100% natural stone products that support sustainable craftsmanship and cultural preservation. Join us in building a legacy of timeless artistry!</p>
+            
+            <div class="partner-features">
+              <div class="feature-item">
+                <div class="feature-icon premium">
+                  <i class="fas fa-check"></i>
+                </div>
+                <div class="feature-text">
+                  <strong>Premium Quality</strong>
+                  <p>Carefully crafted to meet international standards.</p>
+                </div>
+              </div>
+
+              <div class="feature-item">
+                <div class="feature-icon eco">
+                  <i class="fas fa-check"></i>
+                </div>
+                <div class="feature-text">
+                  <strong>Eco-Friendly & Sustainable</strong>
+                  <p>100% natural and durable stone products.</p>
+                </div>
+              </div>
+
+              <div class="feature-item">
+                <div class="feature-icon global">
+                  <i class="fas fa-check"></i>
+                </div>
+                <div class="feature-text">
+                  <strong>Global Reach</strong>
+                  <p>Supplying trusted stone solutions worldwide.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    // Image slider functionality
+    const slides = document.querySelectorAll('.slide');
+    let currentSlide = 0;
+
+    function showSlide(index) {
+      // Remove active class from all slides
+      slides.forEach(slide => slide.classList.remove('active'));
+      
+      // Add active class to current slide
+      slides[index].classList.add('active');
+    }
+
+    function nextSlide() {
+      currentSlide = (currentSlide + 1) % slides.length;
+      showSlide(currentSlide);
+    }
+
+    // Auto-advance slides every 4 seconds
+    setInterval(nextSlide, 3000);
+  </script>
+
+<script>
+  // Counter animation function
+  function animateCounter(element) {
+    const target = parseInt(element.getAttribute('data-target'));
+    const suffix = element.getAttribute('data-suffix') || '';
+      const duration = 2500; // 2.5 seconds
+    const increment = target / (duration / 16); // 60fps
+    let current = 0;
+
+    const updateCounter = () => {
+      current += increment;
+      if (current < target) {
+        // Format number with comma if needed
+        let displayValue = Math.floor(current);
+        if (element.hasAttribute('data-format') && element.getAttribute('data-format') === 'comma') {
+          displayValue = displayValue.toLocaleString();
+        }
+        element.textContent = displayValue + suffix;
+        requestAnimationFrame(updateCounter);
+      } else {
+        // Ensure final value is exact
+        let finalValue = target;
+        if (element.hasAttribute('data-format') && element.getAttribute('data-format') === 'comma') {
+          finalValue = target.toLocaleString();
+        } else {
+          finalValue = target.toString();
+        }
+        element.textContent = finalValue + suffix;
+      }
+    };
+
+    updateCounter();
+  }
+
+  // Intersection Observer to trigger animation when section is visible
+  const statsSection = document.querySelector('.stats-section');
+  const statNumbers = document.querySelectorAll('.stat-number');
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        statNumbers.forEach(stat => {
+          if (!stat.classList.contains('animated')) {
+            stat.classList.add('animated');
+            animateCounter(stat);
+          }
+        });
+        observer.unobserve(entry.target);
+      }
+    });
+  }, {
+    threshold: 0.5
+  });
+
+  if (statsSection) {
+    observer.observe(statsSection);
+  }
+</script>
+
+  <!-- FOOTER -->
+  <footer class="main-footer">
+    <div class="footer-container">
+      <div class="footer-content">
+        <!-- Left: Logo and Social -->
+        <div class="footer-logo-section">
+          <img src="{{ url_for('static', filename='business1/images/logo.jpg') }}" alt="Logo" class="footer-logo" />
+          <div class="footer-social">
+            <a href="https://www.facebook.com/share/1BJNqEdgzz/" class="footer-social-icon"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/memora_enterprises?igsh=MXAxc2FibHVoNTlr&utm_source=qr" class="footer-social-icon"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.linkedin.com/in/memora-stones-and-carvings-43a13a389?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" class="footer-social-icon"><i class="fab fa-linkedin"></i></a>
+          </div>
+        </div>
+
+        <!-- Policy Links -->
+        <div class="footer-section">
+          <h4>Policy Links</h4>
+          <ul class="footer-links">
+            <li><a href="{{ url_for('privacy_policy') }}"><i class="fas fa-tools"></i> Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <!-- Explore -->
+        <div class="footer-section">
+          <h4>Explore</h4>
+          <ul class="footer-links">
+            <li><a href="{{ url_for('index') }}"><i class="fas fa-tools"></i> Home</a></li>
+            <li><a href="{{ url_for('about') }}"><i class="fas fa-tools"></i> About</a></li>
+            <li><a href="{{ url_for('services') }}"><i class="fas fa-tools"></i> Services</a></li>
+            <li><a href="{{ url_for('gallery') }}"><i class="fas fa-tools"></i> Gallery</a></li>
+            <li><a href="{{ url_for('contact') }}"><i class="fas fa-tools"></i> Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact -->
+        <div class="footer-section">
+          <h4>Contact</h4>
+          <ul class="footer-contact">
+            <li><i class="fas fa-phone"></i>+91 87546 62400</li>
+            <li><i class="fas fa-phone"></i>+91 97864 18517</li>
+            <li><i class="fas fa-envelope"></i> memoraenterprises@gmail.com</li>
+            <li><i class="fas fa-map-marker-alt"></i> 11-18B/1,Mylaudy Mainroad,<br> Mylaudy Puthoor, Agasteeswaram, Kanyakumari<br> District, Tamil Nadu.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-copyright">
+        <p>&copy; Copyright 2025 by Memora Enterprises.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
+
