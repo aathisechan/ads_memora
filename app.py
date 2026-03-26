@@ -7,9 +7,9 @@ import os
 app = Flask(__name__, static_folder="static", template_folder="templates")
 CORS(app)
 # Email configuration
-SENDER_EMAIL = os.getenv("SENDER_EMAIL", "memoramsg25@gmail.com")
-SENDER_PASSWORD = os.getenv("SENDER_PASSWORD", "ukrr dfln xjhj kzxv")
-RECIPIENT_EMAIL = os.getenv("RECIPIENT_EMAIL", "memoraenterprises@gmail.com")
+SENDER_EMAIL = os.getenv("SENDER_EMAIL", "@gmail.com")
+SENDER_PASSWORD = os.getenv("SENDER_PASSWORD", "")
+RECIPIENT_EMAIL = os.getenv("RECIPIENT_EMAIL", "@gmail.com")
 # -----------------------
 # Landing page
 # -----------------------
